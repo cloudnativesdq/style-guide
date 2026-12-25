@@ -23,7 +23,7 @@ If you have access to these repos, read them directly for anything this system d
 - `components/navigation/` — NavLink, SocialIconButton.
 - `ui_kits/website/` — interactive homepage recreation (nav, hero, events, team, footer) with a working ES/EN language toggle.
 - `guidelines/` — foundation specimen cards (colors, type, spacing, brand surfaces/motion) shown in the Design System tab.
-- `assets/` — the community mark (`mark.svg`, one-color `mark-mono.svg`), hero image, OG image, and copied icon SVGs (Lucide + Simple Icons).
+- `assets/` — the community logo (`logo/`: seal, icon and horizontal, each in five color versions), hero image, OG image, and copied icon SVGs (Lucide + Simple Icons).
 - `templates/` — event page, conference page, and slide deck templates.
 - Light/dark theming — `[data-theme="light"]` opt-in on any container; see Visual Foundations.
 
@@ -108,7 +108,7 @@ The codebase ships the full `shadcn/ui` primitive library (49 components in `src
 - `guidelines/*.card.html` — foundation specimen cards (Colors, Type, Spacing, Brand)
 - `ui_kits/website/{index.html,HomePage.jsx,Pages.jsx}` — interactive recreation: homepage, events (filter + modal), team, gallery (carousel), contact (form + toast)
 - `assets/fonts/` — self-hosted Space Grotesk + Inter variable TTFs (OFL licensed)
-- `assets/{mark.svg,mark-mono.svg,hero-banner.jpg,og-image.jpg,icons/*.svg}` — the community mark and its one-color variant, plus brand and icon assets
+- `assets/{logo/*.svg,hero-banner.jpg,og-image.jpg,icons/*.svg}` — the community logo in all its versions, plus brand and icon assets
 - `templates/event-page/`, `templates/conference-page/`, `templates/slide-deck/` — reusable content templates
 - `SKILL.md` — Claude Code-compatible skill wrapper for this system
 - `github.md` — source-repo sync record
@@ -162,7 +162,7 @@ MIT for everything authored here (`LICENSE`). Bundled fonts, icons and images ar
 
 ## Caveats — please help me iterate
 
-1. **Mark** — the approved mark is a tambora, the merengue drum, in `assets/mark.svg` (64x64 viewBox): cyan `#0ea8e6` barrel, light cyan `#7ad8fa` head, white crossed lacing whose bends are nodes, one vermillion `#ce1126` node. `assets/mark-mono.svg` is the one-color variant (`currentColor`, lacing knocked out, head at 0.6 opacity) for single-ink surfaces. `assets/icon.svg` is the simplified tambora for favicons, app icons and avatars (16-64px). The lockup is the mark followed by "Cloud Native Santo Domingo" in Space Grotesk 700; "Cloud Native SDQ" / "CN SDQ" only where a short name is required. Rules: never combine it with CNCF or Kubernetes marks, the Dominican flag's cross or quarters, the coat of arms or the island outline, and never let heritage ultramarine `#002d72` touch vermillion `#ce1126` directly. The social-post template and UI kit still show the old text wordmark.
+1. **Logo** — the approved logo (2026-12-25) is a round seal: the Torre del Homenaje against a turquoise sun, with the sea below. It replaces the tambora. The files in `assets/logo/` are copies from [`cloudnativesdq/brand-kit`](https://github.com/cloudnativesdq/brand-kit), which is the source and holds the full rules: change a logo there first, then copy it here. `seal.svg` is the main logo, `icon.svg` is for favicons, app icons and anything below 60px, and `horizontal.svg` is for wide spaces such as a website header. Each one also comes as `-black`, `-white`, `-blue` (one ink) and `-gray`. All text is outlined, so no font is needed. Rules: place the file as it is, never redraw, recolor, stretch or rotate it; use it once per piece; never combine it with CNCF or Kubernetes marks, the coat of arms or the island outline. The logo uses the CNCF palette (blue `#0086ff`, turquoise `#93eaff`, pink `#d62293`, black, white), while the tokens here still carry the website's cyan `#0ea8e6`. The social-post template and UI kit still show the old text wordmark.
 2. **Dominican heritage accent** — now used as a thin ultramarine/vermillion end-cap on the social-post bottom rule, plus the color tokens. I deliberately stopped short of anything flag- or shield-shaped, since those are protected symbols with their own usage rules. Tell me how much further you want to go (textile/larimar-inspired pattern, map silhouette, taino-motif geometry) and I'll explore options rather than guess.
 3. **Instagram/LinkedIn still not directly readable** — the captions you pasted were enough to build the caption anatomy above; more posts (especially your best-performing graphics) would let me tighten the social-post template's visual formula.
 4. **No Figma / design file** — everything is reverse-engineered from the live codebase; a Figma link would let me verify exact spacing/type and catch anything code-only exploration missed.

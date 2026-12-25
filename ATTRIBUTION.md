@@ -27,7 +27,7 @@ Brand marks (Instagram, LinkedIn, YouTube, GitHub) remain trademarks of their re
 |---|---|---|
 | `hero-banner.jpg` | [cloudnativesdq/website](https://github.com/cloudnativesdq/website) (`src/assets/`) | Provenance not verified upstream — confirm you hold rights before reusing outside the community's own channels. |
 | `og-image.jpg` | same repo (`public/`) | same caveat |
-| `mark.svg`, `mark-mono.svg`, `icon.svg` | same repo (`public/brand/`) | The Cloud Native Santo Domingo community mark, its one-color variant and the simplified small-size icon. Authored for the community; contains no CNCF, Kubernetes or Dominican national symbols. |
+| `logo/*.svg` | [cloudnativesdq/brand-kit](https://github.com/cloudnativesdq/brand-kit) (`open-design/cloud-native-sdq/assets/`) | The Cloud Native Santo Domingo community logo: seal, icon and horizontal versions in full color, black, white, blue and gray. Made for the community; contains no CNCF or Kubernetes logos and no Dominican national symbols. |
 
 ## Trademarks
 
